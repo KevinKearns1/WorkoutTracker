@@ -1,0 +1,4 @@
+# Keep line endings sane across Windows checkouts and Linux static hosts.
+* text=auto eol=lf
+
+*.png binary
