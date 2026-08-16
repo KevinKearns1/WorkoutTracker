@@ -11,13 +11,16 @@ const SHELL = [
   './js/stats.js',
   './js/charts.js',
   './js/ui.js',
+  './js/timer.js',
   './js/views/home.js',
   './js/views/workouts.js',
   './js/views/session.js',
+  './js/views/picker.js',
   './js/views/progress.js',
   './js/views/settings.js',
   './icons/icon-192.png',
   './icons/icon-512.png',
+  './icons/icon-maskable-512.png',
   './icons/apple-touch-icon.png'
 ];
 
